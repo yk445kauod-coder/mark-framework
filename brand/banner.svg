@@ -11,8 +11,9 @@
     <path d="M320 0 V640 M640 0 V640 M960 0 V640"/>
   </g>
   <g transform="translate(88 128) scale(2.5)">
-    <text x="64" y="80" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="800" letter-spacing="-2" fill="#a855f7">MK</text>
-    <rect x="34" y="92" width="60" height="5" rx="2.5" fill="#a855f7" opacity="0.55"/>
+    <path d="M44 24 L20 64 L44 104" fill="none" stroke="#a855f7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M84 24 L108 64 L84 104" fill="none" stroke="#a855f7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="52" y="52" width="24" height="24" rx="5" fill="#d8b4fe"/>
   </g>
   <text x="432" y="300" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="92" font-weight="700" letter-spacing="-2" fill="#f8fafc">Mark</text>
   <text x="436" y="356" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" fill="#a855f7">markdown in, React app out</text>
