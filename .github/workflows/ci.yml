@@ -18,3 +18,8 @@ jobs:
       - run: npm run build
       - name: The generated app should look like a vite project
         run: test -f dist/frontend/App.jsx && test -f dist/frontend/package.json
+      - name: The generated app should install and build
+        working-directory: dist/frontend
+        run: |
+          npm install --no-audit --no-fund
+          npx vite build

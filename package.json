@@ -10,10 +10,17 @@
     "compile": "node cli/mark.js compile ./example",
     "build": "node cli/mark-v3.js build ./example -o ./dist"
   },
-  "keywords": [],
+  "keywords": [
+    "markdown",
+    "compiler",
+    "codegen",
+    "react",
+    "vite",
+    "app-spec"
+  ],
   "author": "",
-  "license": "ISC",
-  "description": "",
+  "license": "MIT",
+  "description": "Markdown-first compiler: a declarative app spec in, a runnable React/Vite app out.",
   "dependencies": {
     "@hono/node-server": "^2.0.3",
     "@types/node": "^25.9.1",
@@ -33,5 +40,17 @@
     "@types/react": "^19.2.15",
     "@types/react-dom": "^19.2.3",
     "typescript": "^6.0.3"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yk445kauod-coder/mark-framework.git"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "files": [
+    "core",
+    "cli",
+    "public"
+  ]
 }
