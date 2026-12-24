@@ -1,5 +1,7 @@
 # Mark
 
+<p align="center"><img src="brand/banner.svg" alt="Mark - markdown in, React app out" width="100%"></p>
+
 A markdown-first compiler that turns a declarative spec into a React application.
 
 > **Status: experimental.** 768 lines of code plus a 5-test suite. It parses a markdown app
