@@ -1,7 +1,5 @@
 node_modules/
 output/
-.DS_Store
+dist/
 .env
-output/
-dist-v3/
-node_modules/
+.DS_Store
