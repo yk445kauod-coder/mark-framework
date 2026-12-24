@@ -2,9 +2,9 @@
 
 A markdown-first compiler that turns a declarative spec into a React application.
 
-> **Status: experimental.** Around 770 lines of code. It parses a markdown app spec, builds
-> an app graph and emits React source. It is a working prototype, not a production
-> framework.
+> **Status: experimental.** 768 lines of code plus a 5-test suite. It parses a markdown app
+> spec, builds an app graph and emits a React/Vite source tree. It is a working prototype,
+> not a production framework.
 
 ## How it works
 
@@ -23,15 +23,21 @@ markdown spec  ->  semantic-parser  ->  app-graph  ->  react-engine  ->  generat
 ## Usage
 
 ```bash
-npm install
-node cli/mark.js compile ./example
-node cli/mark-v3.js build ./example -o ./dist
+npm ci
+npm test                                  # 5 tests
+npm run compile                           # mark v2 output in ./output
+npm run build                             # mark v3 output in ./dist/frontend
 ```
 
 ## Status
 
-Experimental. No tests, no versioning guarantees, and the generated output is checked into
-`example/` only as a reference. Expect to read the source before you rely on it.
+Experimental. No versioning guarantees, and the generated output in `example/` is only a
+reference. Expect to read the source before you rely on it.
+
+What is tested: the parser turns the example into a graph with frontend and backend nodes,
+the design system from `public/design.md` reaches the graph, `toSemanticYAML()` round-trips,
+and the v3 build writes an `App.jsx` that imports one file per page. CI runs `npm ci`,
+`npm test` and `npm run build` on every push.
 
 ## License
 

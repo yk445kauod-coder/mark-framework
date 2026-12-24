@@ -6,7 +6,9 @@
     "example": "example"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test tests/*.test.js",
+    "compile": "node cli/mark.js compile ./example",
+    "build": "node cli/mark-v3.js build ./example -o ./dist"
   },
   "keywords": [],
   "author": "",
