@@ -1,9 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Mark">
   <rect width="128" height="128" rx="26" fill="#0b0f14"/>
-  <g stroke="#a855f7" stroke-width="10" stroke-linecap="round">
-      <path d="M26 32 H102"/>
-      <path d="M26 56 H86"/>
-      <path d="M26 80 H70"/>
-    </g>
-    <path d="M74 96 L86 108 L104 82" fill="none" stroke="#d8b4fe" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="64" y="80" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="800" letter-spacing="-2" fill="#a855f7">MK</text>
+    <rect x="34" y="92" width="60" height="5" rx="2.5" fill="#a855f7" opacity="0.55"/>
 </svg>

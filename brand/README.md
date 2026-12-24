@@ -23,7 +23,7 @@ it is the identity layer.
 
 ## Mark
 
-The same three lines as the README family, checked: text that becomes a product.
+Lettermark `MK`. A typographic placeholder - this project has no bespoke construction yet, and the mark says so instead of borrowing another project's icon.
 
 ## Rules
 
